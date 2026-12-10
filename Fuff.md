@@ -2,7 +2,7 @@
 
 | Flag 					| Usage 										|
 | :--- 					| :---  										|
-| -h   					| Opens help 									|
+| -h   					| Open help pages								|
 | -w   					| Specify wordlist path 						|
 | -u   					| Specify URL 									|
 | -recursion 			| getting sub directory within sub directory 	|
@@ -49,3 +49,4 @@ ffuf -w numbers.txt:FUZZ -u http://example.local/search.php?secret=FUZZ
 ffuf -w /usr/share/wordlists/seclists/Discovery/Web-Content/burp-parameter-names.txt:FUZZ -u http:/example.local/login.php -X POST -d 'FUZZ=key' -H 'Content-Type: application'/x-www-form-urlencoded' -fs xxx 
 ```
 
+<span style="color: #ff5733;">Orange text</span>
