@@ -6,9 +6,9 @@
 | -w   					| Specify wordlist path 						|
 | -u   					| Specify URL 									|
 | -recursion 			| getting sub directory within sub directory 	|
-| -recursion-depth []	| Recursion depth 								|
+| -recursion-depth [ ]	| Recursion depth 								|
 | -e 					| include extension 							|
-| -fs [] 				| filter file size 								|
+| -fs [ ] 				| filter file size 								|
 | -x 					|												|
 | -d 					|												|
 |   					|												|
