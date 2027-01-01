@@ -4,3 +4,6 @@
 
 
 * **[GTFOBins](https://gtfobins.org/)**
+
+
+* **[PayloadsAllTheThings](https://swisskyrepo.github.io/PayloadsAllTheThings/)**
